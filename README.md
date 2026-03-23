@@ -2,6 +2,10 @@
 
 A Flutter-based indoor campus navigation mini project to find the shortest route between classrooms, labs, departments, and staircase connectors across three blocks/floors.
 
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white)](#tech-stack)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 ## Project Overview
 
 Campus Navigation helps students quickly identify the best route from a source room to a destination room inside the college building map.
@@ -18,7 +22,7 @@ Core objectives:
 - Source and destination room selection with searchable picker
 - Shortest-path calculation using Breadth-First Search
 - Staircase-aware multi-floor navigation
-- Animated route drawing
+- Synchronized route-follow animation with guided camera movement
 - Step-by-step route panel with markers
 - Route legend and color coding for clarity
 
@@ -44,6 +48,21 @@ Core objectives:
 3. Path is highlighted with start/end markers.
 4. Step panel shows ordered route instructions.
 
+## SEO Description
+
+Campus Navigation is a Flutter indoor navigation mini project by Karthikeyan S (karthi-ai-hub) that demonstrates graph-based shortest path finding (BFS), animated route guidance, and a multi-floor campus map UI for students and college projects.
+
+## SEO Keywords
+
+- campus navigation flutter
+- flutter mini project
+- indoor navigation app dart
+- shortest path bfs flutter
+- college campus route finder
+- karthikeyan s
+- karthi-ai-hub
+- karthi nexgen tech
+
 ## Run Locally
 
 ```bash
@@ -64,3 +83,14 @@ flutter analyze
 - Real-time location integration (BLE/Wi-Fi)
 - Department-wise filtering and favorites
 - Export/print route instructions
+
+## Author
+
+- Name: Karthikeyan S
+- Brand: karthi-ai-hub
+- Website: https://karthi-nexgen.tech
+
+## Connect
+
+- Portfolio: https://karthi-nexgen.tech
+- GitHub profile: karthi-ai-hub
